@@ -1,0 +1,26 @@
+{
+  "answer": "Badlands",
+  "legs": [
+    {
+      "drive_distance_mi": 1875.2,
+      "drive_time_min": 2036,
+      "estimated": false,
+      "from": "Everglades",
+      "to": "Big Bend"
+    },
+    {
+      "drive_distance_mi": 285.5,
+      "drive_time_min": 378,
+      "estimated": false,
+      "from": "Big Bend",
+      "to": "Carlsbad Caverns"
+    },
+    {
+      "drive_distance_mi": 1003.7,
+      "drive_time_min": 1249,
+      "estimated": false,
+      "from": "Carlsbad Caverns",
+      "to": "Badlands"
+    }
+  ]
+}

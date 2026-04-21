@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: naturle
+    runtime: python
+    plan: free
+    buildCommand: |
+      pip install -r requirements.txt
+      cd naturle && npm ci && npm run build
+    startCommand: gunicorn --chdir api main:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
