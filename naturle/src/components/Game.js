@@ -1,7 +1,6 @@
 import { useState } from "react";
 import Button from "react-bootstrap/Button";
 import Table from "react-bootstrap/Table";
-import Image from "react-bootstrap/Image";
 import Form from "react-bootstrap/Form";
 
 function Game({ problem }) {
@@ -28,7 +27,7 @@ function Game({ problem }) {
                 newGuessHistory.push({
                   guess: selectedGuess,
                   hint:
-                    ((json.solution == "")
+                    ((json.solution === "")
                       ? json.distance + " " + json.direction
                       : "✅"),
                 });

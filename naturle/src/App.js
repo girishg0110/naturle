@@ -1,6 +1,5 @@
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import icon from "./logo.svg";
 import Game from './components/Game.js';
 import { useState, useEffect } from "react";
 
